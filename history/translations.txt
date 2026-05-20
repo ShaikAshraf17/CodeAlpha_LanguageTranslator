@@ -1,0 +1,24 @@
+
+[2026-05-20 19:47:06.403395]
+Input: how are you
+Output: how are you
+
+[2026-05-20 19:47:16.566093]
+Input: how are you
+Output: ఎలా ఉన్నావు
+
+[2026-05-20 19:57:03.006418]
+Input: how are you
+Output: how are you
+
+[2026-05-20 19:57:11.153991]
+Input: how are you
+Output: ఎలా ఉన్నావు
+
+[2026-05-20 20:03:45.522245]
+Input: hlo ashraf
+Output: హలో అష్రాఫ్
+
+[2026-05-20 21:15:36.340968]
+Input: HII ABHI
+Output: హాయ్ అభి
